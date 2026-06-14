@@ -1,0 +1,1076 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QWidget" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>450</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralWidget" native="true">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>450</height>
+    </rect>
+   </property>
+   <widget class="QWidget" name="widget" native="true">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>800</width>
+      <height>450</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QWidget#widget{
+border-image: url(:/images/weaUI.png);
+color:rgb(255,255,255);
+}
+QLabel{
+font: 25 10pt &quot;Microsoft YaHei&quot;;
+border-radius: 4px;
+background-color:argb(60,60,60,130);
+color:rgb(255,255,255);
+}
+Line{
+background-color:rgb(0,85,0);
+}</string>
+    </property>
+    <widget class="QLineEdit" name="lineEditCity">
+     <property name="geometry">
+      <rect>
+       <x>633</x>
+       <y>12</y>
+       <width>113</width>
+       <height>20</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QLabel" name="labelDate">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>3</y>
+       <width>421</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">font: 20pt &quot;黑体&quot;;
+color: rgb(255, 255, 255);
+background-color: rgba(255, 255, 255, 0);</string>
+     </property>
+     <property name="text">
+      <string>2026-01-01</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="Line" name="hLine_1">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>45</y>
+       <width>781</width>
+       <height>1</height>
+      </rect>
+     </property>
+     <property name="orientation">
+      <enum>Qt::Horizontal</enum>
+     </property>
+    </widget>
+    <widget class="Line" name="hLine_10">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>183</y>
+       <width>351</width>
+       <height>1</height>
+      </rect>
+     </property>
+     <property name="orientation">
+      <enum>Qt::Horizontal</enum>
+     </property>
+    </widget>
+    <widget class="Line" name="hLine_11">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>335</y>
+       <width>351</width>
+       <height>1</height>
+      </rect>
+     </property>
+     <property name="orientation">
+      <enum>Qt::Horizontal</enum>
+     </property>
+    </widget>
+    <widget class="QLabel" name="labelTitle">
+     <property name="geometry">
+      <rect>
+       <x>80</x>
+       <y>10</y>
+       <width>171</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">font: 20pt &quot;华文琥珀&quot;;
+background-color: rgba(255, 255, 255, 0);
+color: rgb(85, 255, 0);</string>
+     </property>
+     <property name="text">
+      <string>天气预报</string>
+     </property>
+    </widget>
+    <widget class="QWidget" name="gridLayoutWidget">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>190</y>
+       <width>351</width>
+       <height>141</height>
+      </rect>
+     </property>
+     <layout class="QGridLayout" name="gridLayout">
+      <item row="0" column="0">
+       <widget class="QLabel" name="labelHumidityTitle">
+        <property name="text">
+         <string>湿度</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="0">
+       <widget class="QLabel" name="labelPM25Title">
+        <property name="text">
+         <string>PM2.5</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="0">
+       <widget class="QLabel" name="labelWindDirectionTitle">
+        <property name="text">
+         <string>风向</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="3" column="0">
+       <widget class="QLabel" name="labelWindPowerTitle">
+        <property name="text">
+         <string>风力</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1" colspan="2">
+       <widget class="QLabel" name="labelHumidity">
+        <property name="text">
+         <string>95%</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="1" colspan="2">
+       <widget class="QLabel" name="labelPM25">
+        <property name="text">
+         <string>35</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="1" colspan="2">
+       <widget class="QLabel" name="labelWindDirection">
+        <property name="text">
+         <string>东南风</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="3" column="1" colspan="2">
+       <widget class="QLabel" name="labelWindPower">
+        <property name="text">
+         <string>&lt;3级</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+    <widget class="QWidget" name="gridLayoutWidget_2">
+     <property name="geometry">
+      <rect>
+       <x>260</x>
+       <y>50</y>
+       <width>111</width>
+       <height>49</height>
+      </rect>
+     </property>
+     <layout class="QGridLayout" name="gridLayout_2">
+      <item row="0" column="0" rowspan="2">
+       <widget class="QLabel" name="labelIconLocation">
+        <property name="styleSheet">
+         <string notr="true">background-color: rgba(60, 60, 60, 0);
+image: url(:/icons/location.png);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1" rowspan="2" colspan="2">
+       <widget class="QLabel" name="labelCity">
+        <property name="styleSheet">
+         <string notr="true">background-color: rgba(60, 60, 60, 0);
+color: rgb(255, 255, 255);
+font: 16pt &quot;Microsoft YaHei UI&quot;;</string>
+        </property>
+        <property name="text">
+         <string>长沙</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+    <widget class="QWidget" name="gridLayoutWidget_3">
+     <property name="geometry">
+      <rect>
+       <x>370</x>
+       <y>50</y>
+       <width>421</width>
+       <height>391</height>
+      </rect>
+     </property>
+     <layout class="QGridLayout" name="gridLayout_3">
+      <item row="1" column="1">
+       <widget class="QLabel" name="labelDate_1">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>02/02</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="2">
+       <widget class="QLabel" name="labelDate_2">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>03/03</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="3">
+       <widget class="QLabel" name="labelDate_3">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>04/04</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="0">
+       <widget class="QLabel" name="labelWeek_0">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>昨天</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="4" column="1" rowspan="2">
+       <widget class="QLabel" name="labelIconWeatherType_1">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;
+image: url(:/weather-icons/day/小雨.png);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="2">
+       <widget class="QLabel" name="labelWeek_2">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>明天</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="4" column="0" rowspan="2">
+       <widget class="QLabel" name="labelIconWeatherType_0">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;
+image: url(:/weather-icons/day/小雨.png);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="3" column="0">
+       <widget class="QLabel" name="labelWeatherType_0">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>阴</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="6" column="0">
+       <widget class="QLabel" name="labelMaxTemp_0">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>10℃</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="9" column="0">
+       <widget class="QLabel" name="labelMinTemp_0">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>-1℃</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="7" column="0" rowspan="2" colspan="6">
+       <widget class="QLabel" name="labelTempCurve">
+        <property name="text">
+         <string>温度曲线</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QLabel" name="labelWeek_1">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>今天</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="4">
+       <widget class="QLabel" name="labelWeek_4">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>周五</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="3">
+       <widget class="QLabel" name="labelWeek_3">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>后天</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="0">
+       <widget class="QLabel" name="labelQuality_0">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;
+color: rgb(0, 170, 0);</string>
+        </property>
+        <property name="text">
+         <string>优质</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="5">
+       <widget class="QLabel" name="labelWeek_5">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>周六</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="0">
+       <widget class="QLabel" name="labelDate_0">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>01/01</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="1">
+       <widget class="QLabel" name="labelQuality_1">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;
+color: rgb(255, 255, 0);</string>
+        </property>
+        <property name="text">
+         <string>良好</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="5">
+       <widget class="QLabel" name="labelDate_6">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>06/06</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="4" column="3" rowspan="2">
+       <widget class="QLabel" name="labelIconWeatherType_3">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;
+image: url(:/weather-icons/day/小雨.png);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="4" column="5" rowspan="2">
+       <widget class="QLabel" name="labelIconWeatherType_5">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;
+image: url(:/weather-icons/day/小雨.png);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="4" column="4" rowspan="2">
+       <widget class="QLabel" name="labelIconWeatherType_4">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;
+image: url(:/weather-icons/day/小雨.png);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="4" column="2" rowspan="2">
+       <widget class="QLabel" name="labelIconWeatherType_2">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;
+image: url(:/weather-icons/day/小雨.png);</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="4">
+       <widget class="QLabel" name="labelDate_5">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>05/05</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="2">
+       <widget class="QLabel" name="labelQuality_2">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;
+color: rgb(255, 170, 0);</string>
+        </property>
+        <property name="text">
+         <string>轻度污染</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="3">
+       <widget class="QLabel" name="labelQuality_3">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;
+color: rgb(255, 0, 0);</string>
+        </property>
+        <property name="text">
+         <string>中度污染</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="4">
+       <widget class="QLabel" name="labelQuality_4">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;
+color: rgb(170, 0, 0);</string>
+        </property>
+        <property name="text">
+         <string>严重污染</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="5">
+       <widget class="QLabel" name="labelQuality_5">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>良</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="3" column="1">
+       <widget class="QLabel" name="labelWeatherType_1">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>阴</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="3" column="2">
+       <widget class="QLabel" name="labelWeatherType_2">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>阴</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="3" column="3">
+       <widget class="QLabel" name="labelWeatherType_3">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>阴</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="3" column="4">
+       <widget class="QLabel" name="labelWeatherType_4">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>阴</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="3" column="5">
+       <widget class="QLabel" name="labelWeatherType_5">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>阴</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="6" column="1">
+       <widget class="QLabel" name="labelMaxTemp_1">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>10℃</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="6" column="2">
+       <widget class="QLabel" name="labelMaxTemp_2">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>10℃</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="6" column="3">
+       <widget class="QLabel" name="labelMaxTemp_3">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>10℃</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="6" column="4">
+       <widget class="QLabel" name="labelMaxTemp_4">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>10℃</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="6" column="5">
+       <widget class="QLabel" name="labelMaxTemp_5">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>10℃</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="9" column="1">
+       <widget class="QLabel" name="labelMinTemp_1">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>-1℃</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="9" column="2">
+       <widget class="QLabel" name="labelMinTemp_2">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>-1℃</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="9" column="3">
+       <widget class="QLabel" name="labelMinTemp_3">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>-1℃</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="9" column="4">
+       <widget class="QLabel" name="labelMinTemp_4">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>-1℃</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item row="9" column="5">
+       <widget class="QLabel" name="labelMinTemp_5">
+        <property name="styleSheet">
+         <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
+        </property>
+        <property name="text">
+         <string>-1℃</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+    <widget class="QLabel" name="labelIconLeaf">
+     <property name="geometry">
+      <rect>
+       <x>18</x>
+       <y>58</y>
+       <width>20</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">image: url(:/icons/leaf.png);
+</string>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QLabel" name="labelAirQuality">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>60</y>
+       <width>21</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: rgba(255, 255, 255, 0);</string>
+     </property>
+     <property name="text">
+      <string>优</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="labelTemp">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>50</y>
+       <width>241</width>
+       <height>101</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: rgb(255, 255, 255);
+font: 50pt &quot;Arial&quot;;</string>
+     </property>
+     <property name="text">
+      <string>9℃</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="labelWeatherType">
+     <property name="geometry">
+      <rect>
+       <x>150</x>
+       <y>120</y>
+       <width>101</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: rgba(60, 60, 60, 0);
+color: rgb(255, 255, 255);</string>
+     </property>
+     <property name="text">
+      <string>晴</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="labelIconWeatherType">
+     <property name="geometry">
+      <rect>
+       <x>270</x>
+       <y>103</y>
+       <width>71</width>
+       <height>71</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: rgba(60, 60, 60, 0);
+image: url(:/weather-icons/day/晴.png);</string>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QLabel" name="labelNotice">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>160</y>
+       <width>251</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: rgba(255, 255, 255, 0);</string>
+     </property>
+     <property name="text">
+      <string>天气提示</string>
+     </property>
+    </widget>
+    <widget class="Line" name="vLine_1">
+     <property name="geometry">
+      <rect>
+       <x>205</x>
+       <y>340</y>
+       <width>1</width>
+       <height>101</height>
+      </rect>
+     </property>
+     <property name="orientation">
+      <enum>Qt::Vertical</enum>
+     </property>
+    </widget>
+    <widget class="QWidget" name="gridLayoutWidget_4">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>340</y>
+       <width>181</width>
+       <height>101</height>
+      </rect>
+     </property>
+     <layout class="QGridLayout" name="gridLayout_4">
+      <item row="0" column="1">
+       <widget class="QTextBrowser" name="textBrowserColdIndex"/>
+      </item>
+      <item row="0" column="0">
+       <widget class="QLabel" name="labelColdIndex">
+        <property name="styleSheet">
+         <string notr="true">color: rgb(255, 255, 255);
+border-radius:3px;
+</string>
+        </property>
+        <property name="text">
+         <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:12pt;&quot;&gt;感&lt;br/&gt;冒&lt;br/&gt;指&lt;br/&gt;数&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+    <widget class="QToolButton" name="toolButtonSearch">
+     <property name="geometry">
+      <rect>
+       <x>724</x>
+       <y>13</y>
+       <width>18</width>
+       <height>18</height>
+      </rect>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">border-image: url(:/icons/search.png);</string>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QToolButton" name="toolButtonRefresh">
+     <property name="geometry">
+      <rect>
+       <x>753</x>
+       <y>6</y>
+       <width>31</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: rgba(255, 255, 255, 0);
+border-image: url(:/icons/refresh.png);</string>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QLabel" name="labelSunRiseSet">
+     <property name="geometry">
+      <rect>
+       <x>210</x>
+       <y>340</y>
+       <width>151</width>
+       <height>101</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <zorder>labelTemp</zorder>
+    <zorder>lineEditCity</zorder>
+    <zorder>labelDate</zorder>
+    <zorder>hLine_1</zorder>
+    <zorder>hLine_10</zorder>
+    <zorder>hLine_11</zorder>
+    <zorder>labelTitle</zorder>
+    <zorder>gridLayoutWidget</zorder>
+    <zorder>gridLayoutWidget_2</zorder>
+    <zorder>gridLayoutWidget_3</zorder>
+    <zorder>labelIconLeaf</zorder>
+    <zorder>labelAirQuality</zorder>
+    <zorder>labelWeatherType</zorder>
+    <zorder>labelIconWeatherType</zorder>
+    <zorder>labelNotice</zorder>
+    <zorder>vLine_1</zorder>
+    <zorder>gridLayoutWidget_4</zorder>
+    <zorder>toolButtonSearch</zorder>
+    <zorder>toolButtonRefresh</zorder>
+    <zorder>labelSunRiseSet</zorder>
+   </widget>
+  </widget>
+ </widget>
+ <layoutdefault spacing="6" margin="11"/>
+ <resources/>
+ <connections/>
+</ui>
