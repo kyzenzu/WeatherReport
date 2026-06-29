@@ -4,7 +4,7 @@
 #
 #-------------------------------------------------
 
-QT       += core gui
+QT       += core gui network
 
 greaterThan(QT_MAJOR_VERSION, 4): QT += widgets
 
@@ -25,9 +25,12 @@ DEFINES += QT_DEPRECATED_WARNINGS
 CONFIG += resources_big
 
 SOURCES += main.cpp\
-        mainwindow.cpp
+        mainwindow.cpp \
+    weatherdata.cpp
 
-HEADERS  += mainwindow.h
+HEADERS  += mainwindow.h \
+    weathertool.h \
+    weatherdata.h
 
 FORMS    += mainwindow.ui
 

@@ -510,7 +510,7 @@ color: rgb(255, 255, 0);</string>
        </widget>
       </item>
       <item row="1" column="5">
-       <widget class="QLabel" name="labelDate_6">
+       <widget class="QLabel" name="labelDate_5">
         <property name="styleSheet">
          <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
         </property>
@@ -579,7 +579,7 @@ image: url(:/weather-icons/day/小雨.png);</string>
        </widget>
       </item>
       <item row="1" column="4">
-       <widget class="QLabel" name="labelDate_5">
+       <widget class="QLabel" name="labelDate_4">
         <property name="styleSheet">
          <string notr="true">font: 25 12pt &quot;Microsoft YaHei&quot;;</string>
         </property>
@@ -1047,8 +1047,8 @@ border-image: url(:/icons/refresh.png);</string>
       <string/>
      </property>
     </widget>
-    <zorder>labelTemp</zorder>
     <zorder>lineEditCity</zorder>
+    <zorder>labelTemp</zorder>
     <zorder>labelDate</zorder>
     <zorder>hLine_1</zorder>
     <zorder>hLine_10</zorder>
@@ -1064,9 +1064,9 @@ border-image: url(:/icons/refresh.png);</string>
     <zorder>labelNotice</zorder>
     <zorder>vLine_1</zorder>
     <zorder>gridLayoutWidget_4</zorder>
-    <zorder>toolButtonSearch</zorder>
     <zorder>toolButtonRefresh</zorder>
     <zorder>labelSunRiseSet</zorder>
+    <zorder>toolButtonSearch</zorder>
    </widget>
   </widget>
  </widget>
