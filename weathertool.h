@@ -10,12 +10,12 @@
 #include <QFile>
 #include <QCoreApplication>
 
+/* 主要工作：完成CityName到CityCode的映射 */
 class WeatherTool {
 public:
     WeatherTool() {
         /* 从citycode.json中读取原始JSON数据 */
         QString fileName = QCoreApplication::applicationDirPath();
-        qDebug() << fileName;
         fileName += "/citycode.json";
 
         QFile file(fileName);
@@ -27,7 +27,6 @@ public:
         }
 
         QByteArray json = file.readAll();
-        qDebug() << fileName;
         file.close();
 
         /* 先用JDoc读取原始JSON数据 */
